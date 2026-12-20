@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>코지비트(Cozybeat) 중계 페이지 — 테스트 템플릿</title>
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- =========================================================
+       [설정 1] Google Tag Manager (GTM) — 사용 시 GTM-XXXXXXX 교체
+       ========================================================= -->
+  <script>
+    window.TRACKING_CONFIG = {
+      // GA4 측정 ID를 입력하세요 (예: 'G-ABC123DEF4')
+      GA4_MEASUREMENT_ID: 'G-M5NJC0P4W8',
+      // GTM 컨테이너 ID를 입력하세요 (선택, 예: 'GTM-ABC1234')
+      GTM_ID: 'GTM-MKG49CLL',
+      // 10초 체류/이탈 기준 시간(ms)
+      ENGAGE_THRESHOLD_MS: 10000,
+      // 최종 이동할 상세페이지 URL (스마트스토어/자사몰)
+      TARGET_PRODUCT_URL: 'https://smartstore.naver.com/'
+    };
+  </script>
+
+  <!-- GA4 (gtag.js) 기본 스니펫 -->
+  <script>
+    (function () {
+      var id = window.TRACKING_CONFIG.GA4_MEASUREMENT_ID;
+      if (id && id !== 'G-XXXXXXXXXX') {
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
+        document.head.appendChild(s);
+
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag('js', new Date());
+        window.gtag('config', id, { send_page_view: true });
+      } else {
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+      }
+    })();
+  </script>
+
+  <!-- GTM 스니펫 (GTM_ID 입력 시 자동 활성화) -->
+  <script>
+    (function (w, d, s, l) {
+      var gtmId = w.TRACKING_CONFIG.GTM_ID;
+      if (!gtmId || gtmId === 'GTM-XXXXXXX') return;
+      w[l] = w[l] || [];
+      w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+      var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s);
+      j.async = true;
+      j.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(gtmId);
+      f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer');
+  </script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MKG49CLL"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <main class="page">
+    <!-- 행 1: 히어로 / 상단 영역 -->
+    <section class="block hero" data-section="row_1" data-section-name="1행_히어로_상단">
+      <span class="badge">마케팅 1팀 테스트 중계 페이지</span>
+      <h1>하루 15분, 뭉친 종아리·발의<br />피로를 가볍게 푸는 루틴</h1>
+      <p class="sub">
+        복잡한 설명은 빼고, 실제 구매 전 꼭 확인해야 할 핵심만 모았습니다.
+      </p>
+      <a
+        href="https://smartstore.naver.com/"
+        class="cta-btn primary"
+        data-cta="cta_1"
+        data-cta-label="CTA1_상단_히어로_바로보기"
+      >
+        상세 스펙 &amp; 후기 바로 보기
+      </a>
+    </section>
+
+    <!-- 행 2: 공감 / 문제 제기 -->
+    <section class="block" data-section="row_2" data-section-name="2행_공감_문제제기">
+      <h2>이런 분들께 특히 잘 맞아요</h2>
+      <ul class="checklist">
+        <li>오래 서 있거나 걸은 날 종아리가 묵직한 분</li>
+        <li>퇴근 후 집에서 간편하게 케어하고 싶은 분</li>
+        <li>선물용으로 부담 없는 실용적인 제품을 찾는 분</li>
+      </ul>
+    </section>
+
+    <!-- 행 3: 핵심 포인트 / 비교 -->
+    <section class="block" data-section="row_3" data-section-name="3행_핵심포인트_비교">
+      <h2>본품 vs 미니, 뭐가 다를까요?</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>코지비트 본품</h3>
+          <p>집·사무실에서 안정적으로 사용하는 기본형 모델</p>
+        </div>
+        <div class="card">
+          <h3>코지비트 미니</h3>
+          <p>가볍고 콤팩트해 휴대·보관이 편한 포터블 모델</p>
+        </div>
+      </div>
+      <a
+        href="https://smartstore.naver.com/"
+        class="cta-btn secondary"
+        data-cta="cta_2"
+        data-cta-label="CTA2_중단_모델비교_확인"
+      >
+        내게 맞는 모델 자세히 보기
+      </a>
+    </section>
+
+    <!-- 행 4: 리뷰 / 신뢰 요소 -->
+    <section class="block" data-section="row_4" data-section-name="4행_실사용자_리뷰">
+      <h2>실제 구매자들이 많이 언급한 포인트</h2>
+      <blockquote class="review-box">
+        “사용법이 단순해서 부모님도 바로 켜서 쓰시고, 15분 타이머가 있어 편합니다.”
+      </blockquote>
+      <a
+        href="https://smartstore.naver.com/"
+        class="cta-btn secondary"
+        data-cta="cta_3"
+        data-cta-label="CTA3_리뷰띠_후기더보기"
+      >
+        실제 구매 리뷰 더 보기
+      </a>
+    </section>
+
+    <!-- 행 5: FAQ / 하단 최종 CTA -->
+    <section class="block" data-section="row_5" data-section-name="5행_FAQ_최종전환">
+      <h2>구매 전 자주 묻는 질문</h2>
+      <details class="faq">
+        <summary>구성품과 충전 방식이 궁금해요</summary>
+        <p>본체, 충전 케이블, 사용 설명서가 기본 포함됩니다. (실제 안내 문구로 교체하세요)</p>
+      </details>
+      <details class="faq">
+        <summary>A/S는 어떻게 진행되나요?</summary>
+        <p>코지마 공식 고객센터를 통해 정식 A/S 접수가 가능합니다.</p>
+      </details>
+      <a
+        href="https://smartstore.naver.com/"
+        class="cta-btn primary"
+        data-cta="cta_4"
+        data-cta-label="CTA4_하단_최종구매하기"
+      >
+        공식 스토어에서 구매하기
+      </a>
+    </section>
+  </main>
+
+  <script src="./tracking.js"></script>
+</body>
+</html>
