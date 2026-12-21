@@ -429,5 +429,32 @@
   </div>
 
   <script src="./tracking.js"></script>
+  <div id="cap-status" style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#111;color:#7CFC00;font:12px monospace;padding:6px 10px;">capture: idle (add #runcapture to start)</div>
+  <script>
+    (function () {
+      var box = document.getElementById('cap-status');
+      if (location.hash.indexOf('runcapture') === -1) return;
+      var tries = 0;
+      function go() {
+        if (!(window.figma && typeof window.figma.captureForDesign === 'function')) {
+          tries++;
+          box.textContent = 'capture: waiting for figma script (' + tries + ')';
+          if (tries > 80) { box.textContent = 'capture: ERROR figma script not loaded'; return; }
+          return setTimeout(go, 500);
+        }
+        box.textContent = 'capture: RUNNING';
+        Promise.resolve(window.figma.captureForDesign({
+          captureId: '4f19e2cf-1f91-42a4-becf-33a4f71b434f',
+          endpoint: 'https://mcp.figma.com/mcp/capture/4f19e2cf-1f91-42a4-becf-33a4f71b434f/submit?bindVariables=true&promptId=6f1c2a8e-4b7d-4e2a-9c3f-2d8b5a1e7c40',
+          selector: '.page'
+        })).then(function (r) {
+          box.textContent = 'capture: DONE ' + (r === undefined ? '' : JSON.stringify(r).slice(0, 300));
+        }).catch(function (e) {
+          box.textContent = 'capture: ERROR ' + (e && e.message ? e.message : String(e));
+        });
+      }
+      setTimeout(go, 3000);
+    })();
+  </script>
 </body>
 </html>
