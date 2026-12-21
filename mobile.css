@@ -1,0 +1,108 @@
+/* 모바일용 중계 페이지 전용 (mobile.html에서만 불러옴)
+   폭을 폰 기준 430px로 고정해서 PC로 열어도 폰 화면처럼 보이게 함 */
+
+body.m { background: #e9e9ee; font-size: 16px; padding-bottom: 76px; }
+.m .page { max-width: 430px; background: #fff; box-shadow: 0 0 24px rgba(0,0,0,0.06); }
+.m .sticky-bar { max-width: 430px; padding: 8px 14px calc(8px + env(safe-area-inset-bottom)); }
+.m .sticky-bar .cta { min-height: 52px; font-size: 17px; }
+.m .sticky-price b { font-size: 18px; }
+
+.m .block { padding: 36px 18px; border-bottom-width: 6px; }
+.m h1 { font-size: 34px; }
+.m h2 { font-size: 25px; margin-bottom: 12px; }
+.m h3 { font-size: 17px; }
+.m .sub-title { font-size: 20px; margin: 28px 0 10px; }
+.m .lead { font-size: 16px; margin-bottom: 16px; }
+.m .note { font-size: 14px; }
+
+/* CTA: 손가락으로 누르기 쉬운 높이 */
+.m .cta { min-height: 54px; display: flex; align-items: center; justify-content: center; font-size: 17px; padding: 14px; margin-top: 18px; }
+
+/* 행 00: 폰 첫 화면 안에 사진·제목·평점·CTA 1이 들어오게 */
+.m .hero { padding: 12px 12px 28px; }
+.m .ph-hero { min-height: 360px; border-radius: 16px; }
+.m .hero-copy { padding: 18px; }
+.m .hero-sub { font-size: 20px; margin: 8px 0 2px; }
+.m .hero-desc { font-size: 15px; }
+.m .hero-thumbs { top: 10px; right: 10px; gap: 6px; }
+.m .hero-thumbs li, .m .hero-thumbs img { width: 60px; }
+.m .hero-thumbs img { height: 60px; }
+.m .hero-thumbs span { font-size: 10px; padding: 3px 1px; }
+.m .rating { font-size: 22px; margin: 14px 6px 6px; }
+.m .rating span { font-size: 17px; }
+.m .trust { justify-content: flex-start; gap: 4px 12px; margin: 0 6px; }
+.m .trust li { font-size: 13px; }
+.m .hero .cta { margin: 14px 6px 0; width: auto; }
+.m .jump { margin: 22px 6px 10px; font-size: 15px; }
+.m .timeline { margin: 0 6px; }
+.m .timeline b { font-size: 19px; }
+.m .timeline span { font-size: 12px; }
+
+/* 그리드: 기본 1열, 사진 위주 칸만 2열 */
+.m .grid-2 { grid-template-columns: 1fr; gap: 12px; }
+.m .grid-2.parts { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.m .grid-3 { grid-template-columns: 1fr; gap: 10px; }
+.m .grid-3.care { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.m .care .ph { min-height: 96px; }
+.m .care b { font-size: 13px; margin-top: 6px; }
+.m .care span { font-size: 12px; line-height: 1.4; display: block; }
+.m .grid-4 { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+
+/* 행 00-2: 이유 3가지를 가로형 카드로 */
+.m .reason { display: grid; grid-template-columns: 48px 1fr; gap: 4px 12px; text-align: left; padding: 16px; align-items: center; }
+.m .reason .icon { width: 44px; height: 44px; margin: 0; grid-row: span 3; }
+.m .reason h3 { font-size: 16px; }
+.m .reason p { margin: 0; font-size: 14px; }
+.m .reason em { justify-self: start; }
+
+/* 행 01 하루 카드 */
+.m .day-card { padding: 14px; }
+.m .day-card .ph { min-height: 190px; }
+.m .day-card .before, .m .day-card .after { font-size: 14px; }
+.m .scene .inset { width: 64px; height: 64px; }
+
+/* 행 02 */
+.m .part figcaption { font-size: 15px; }
+.m .steps, .m .flow { gap: 8px; }
+.m .steps li, .m .flow li { padding: 12px 6px; }
+.m .steps b, .m .flow b { font-size: 14px; }
+.m .steps span, .m .flow span { font-size: 12px; line-height: 1.4; display: block; }
+
+/* 행 03 표: 폰에서 좁지 않게 */
+.m .compare { font-size: 13px; }
+.m .compare th, .m .compare td { padding: 9px 8px; }
+.m .compare tbody th { width: 24%; }
+.m .modes { padding: 18px 14px; margin-top: 24px; }
+.m .modes-title { font-size: 22px; }
+.m .mode { padding: 14px; }
+.m .mode h4 { font-size: 17px; }
+.m .mode p { font-size: 14px; }
+
+/* 행 04: 화면 캡처는 2열 */
+.m #row_04 .grid-2 { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.m .screen { padding: 12px; }
+.m .screen .ph { min-height: 110px; margin-bottom: 8px; }
+.m .screen h3 { font-size: 14px; }
+.m .screen p { font-size: 13px; line-height: 1.45; }
+
+/* 행 05 숫자 칸 */
+.m .stats b { font-size: 18px; }
+.m .stats span { font-size: 12px; }
+.m .stats.four { grid-template-columns: repeat(2, 1fr); }
+
+/* 행 06 스와이프 카드 */
+.m .rec { flex-basis: 70%; }
+
+/* 행 07 본품 vs 미니 */
+.m .models td, .m .models th { font-size: 13px; }
+.m .models .photo-row .ph { min-height: 110px; }
+
+/* 행 09 */
+.m .price { font-size: 26px; }
+.m .price s { font-size: 16px; }
+.m .kv { grid-template-columns: 80px 1fr; font-size: 14px; }
+.m .parts-list li { font-size: 13px; }
+
+/* 행 10 */
+.m .fold summary { padding: 15px 16px; min-height: 52px; }
+.m .fold-body { font-size: 13px; }

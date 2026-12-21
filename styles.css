@@ -67,6 +67,9 @@ h3 { font-size: 19px; font-weight: 700; }
 .ph.has-img.contain > img { object-fit: contain; }
 .wave { width: 100%; height: auto; border-radius: 10px; margin-top: 12px; }
 .care .ph { min-height: 150px; }
+.ph.colors { min-height: 0; aspect-ratio: 640 / 729; }
+.rec .ph.has-img { aspect-ratio: 4 / 5; min-height: 0; }
+.parts-list .ph.has-img { aspect-ratio: 330 / 195; min-height: 0; }
 
 /* 행 00 첫 화면 */
 .hero { padding-top: 24px; }
