@@ -62,7 +62,7 @@ h3 { font-size: 19px; font-weight: 700; }
 .ph-wave { min-height: 120px; margin-top: 12px; }
 .ph-video { min-height: 300px; margin-top: 16px; }
 .ph.has-img { border: 0; background: #ddd; }
-.ph.has-img > img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; }
+.ph.has-img > img:not(.inset) { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; }
 
 /* 행 00 첫 화면 */
 .hero { padding-top: 24px; }
