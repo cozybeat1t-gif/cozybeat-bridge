@@ -216,6 +216,9 @@ h3 { font-size: 19px; font-weight: 700; }
 .parts-list b { display: block; margin-top: 6px; font-size: 15px; }
 .parts-list span { color: #666; }
 .kv { display: grid; grid-template-columns: 96px 1fr; gap: 10px 12px; margin: 14px 0 0; font-size: 15px; }
+.brand-award { margin: 12px 0 14px; border-radius: 12px; overflow: hidden; border: 1px solid var(--border); background: #221d17; }
+.brand-award img { width: 100%; max-width: 440px; height: auto; margin: 0 auto; }
+.brand-award figcaption { padding: 8px 12px; font-size: 13px; color: #fff; text-align: center; background: #2c241b; }
 .kv dt { font-weight: 700; color: #666; }
 .kv dd { margin: 0; }
 .price { font-size: 30px; margin: 28px 0 0; }
