@@ -92,6 +92,12 @@ h3 { font-size: 19px; font-weight: 700; }
 
 .rating { font-size: 28px; font-weight: 800; margin: 24px 0 8px; }
 .rating span { font-size: 22px; margin-left: 6px; }
+.hero-badges { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 18px 0 6px; text-align: center; }
+.hero-badge { background: var(--gray-light); border-radius: 14px; padding: 16px 10px; }
+.hero-badge .stars { color: #f59e0b; font-size: 14px; margin-bottom: 4px; }
+.hero-badge b { display: block; font-size: 24px; font-weight: 800; margin-bottom: 4px; }
+.hero-badge strong { display: block; font-size: 15px; font-weight: 700; margin-bottom: 4px; line-height: 1.35; }
+.hero-badge small { display: block; font-size: 12px; color: var(--gray-mid); line-height: 1.4; }
 .jump { display: inline-block; font-size: 16px; font-weight: 700; color: var(--salmon-deep); text-decoration: none; margin-bottom: 12px; }
 
 .timeline { list-style: none; padding: 0; margin: 0 0 20px; display: grid; grid-template-columns: repeat(4, 1fr); position: relative; }
@@ -279,6 +285,11 @@ h3 { font-size: 19px; font-weight: 700; }
   .hero-thumbs span { font-size: 10px; padding: 3px 1px; }
   .rating { font-size: 22px; margin: 14px 6px 6px; }
   .rating span { font-size: 17px; }
+  .hero-badges { gap: 6px; margin: 12px 6px 4px; }
+  .hero-badge { padding: 12px 6px; border-radius: 12px; }
+  .hero-badge b { font-size: 18px; }
+  .hero-badge strong { font-size: 12px; }
+  .hero-badge small { font-size: 10px; }
   .trust { justify-content: flex-start; gap: 4px 12px; margin: 0 6px; }
   .trust li { font-size: 13px; }
   .hero .cta { margin: 14px 6px 0; width: auto; }
