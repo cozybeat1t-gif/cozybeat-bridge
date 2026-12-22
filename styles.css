@@ -243,3 +243,98 @@ h3 { font-size: 19px; font-weight: 700; }
 .sticky-price s { font-size: 13px; color: var(--gray-mid); }
 .sticky-price b { font-size: 20px; }
 .sticky-bar .cta { margin: 0; flex: 1; padding: 14px; font-size: 18px; }
+
+/* 모바일 반응형 통합 (640px 이하: 기존 mobile.css 최적화 반영) */
+@media (max-width: 640px) {
+  body { font-size: 16px; padding-bottom: 76px; }
+  .sticky-bar { padding: 8px 14px calc(8px + env(safe-area-inset-bottom)); }
+  .sticky-bar .cta { min-height: 52px; font-size: 17px; }
+  .sticky-price b { font-size: 18px; }
+
+  .block { padding: 36px 18px; border-bottom-width: 6px; }
+  h1 { font-size: 34px; }
+  h2 { font-size: 25px; margin-bottom: 12px; }
+  h3 { font-size: 17px; }
+  .sub-title { font-size: 20px; margin: 28px 0 10px; }
+  .lead { font-size: 16px; margin-bottom: 16px; }
+  .note { font-size: 14px; }
+
+  .cta { min-height: 54px; display: flex; align-items: center; justify-content: center; font-size: 17px; padding: 14px; margin-top: 18px; }
+
+  .hero { padding: 12px 12px 28px; }
+  .ph-hero { min-height: 360px; border-radius: 16px; }
+  .hero-copy { padding: 18px; }
+  .hero-sub { font-size: 20px; margin: 8px 0 2px; }
+  .hero-desc { font-size: 15px; }
+  .hero-thumbs { top: 10px; right: 10px; gap: 6px; }
+  .hero-thumbs li, .hero-thumbs img { width: 60px; }
+  .hero-thumbs img { height: 60px; }
+  .hero-thumbs span { font-size: 10px; padding: 3px 1px; }
+  .rating { font-size: 22px; margin: 14px 6px 6px; }
+  .rating span { font-size: 17px; }
+  .trust { justify-content: flex-start; gap: 4px 12px; margin: 0 6px; }
+  .trust li { font-size: 13px; }
+  .hero .cta { margin: 14px 6px 0; width: auto; }
+  .jump { margin: 22px 6px 10px; font-size: 15px; }
+  .timeline { margin: 0 6px; }
+  .timeline b { font-size: 19px; }
+  .timeline span { font-size: 12px; }
+
+  .grid-2 { grid-template-columns: 1fr; gap: 12px; }
+  .grid-2.parts { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .grid-3 { grid-template-columns: 1fr; gap: 10px; }
+  .grid-3.care { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .care .ph { min-height: 96px; }
+  .care b { font-size: 13px; margin-top: 6px; }
+  .care span { font-size: 12px; line-height: 1.4; display: block; }
+  .grid-4 { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+
+  .reason { display: grid; grid-template-columns: 48px 1fr; gap: 4px 12px; text-align: left; padding: 16px; align-items: center; }
+  .reason .icon { width: 44px; height: 44px; margin: 0; grid-row: span 3; }
+  .reason h3 { font-size: 16px; }
+  .reason p { margin: 0; font-size: 14px; }
+  .reason em { justify-self: start; }
+
+  .day-card { padding: 14px; }
+  .day-card .ph { min-height: 190px; }
+  .day-card .before, .day-card .after { font-size: 14px; }
+  .scene .inset { width: 64px; height: 64px; }
+
+  .part figcaption { font-size: 15px; }
+  .steps, .flow { gap: 8px; }
+  .steps li, .flow li { padding: 12px 6px; }
+  .steps b, .flow b { font-size: 14px; }
+  .steps span, .flow span { font-size: 12px; line-height: 1.4; display: block; }
+
+  .compare { font-size: 13px; }
+  .compare th, .compare td { padding: 9px 8px; }
+  .compare tbody th { width: 24%; }
+  .modes { padding: 18px 14px; margin-top: 24px; }
+  .modes-title { font-size: 22px; }
+  .mode { padding: 14px; }
+  .mode h4 { font-size: 17px; }
+  .mode p { font-size: 14px; }
+
+  #row_04 .grid-2 { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .screen { padding: 12px; }
+  .screen .ph { min-height: 110px; margin-bottom: 8px; }
+  .screen h3 { font-size: 14px; }
+  .screen p { font-size: 13px; line-height: 1.45; }
+
+  .stats b { font-size: 18px; }
+  .stats span { font-size: 12px; }
+  .stats.four { grid-template-columns: repeat(2, 1fr); }
+
+  .rec { flex-basis: 70%; }
+
+  .models td, .models th { font-size: 13px; }
+  .models .photo-row .ph { min-height: 110px; }
+
+  .price { font-size: 26px; }
+  .price s { font-size: 16px; }
+  .kv { grid-template-columns: 80px 1fr; font-size: 14px; }
+  .parts-list li { font-size: 13px; }
+
+  .fold summary { padding: 15px 16px; min-height: 52px; }
+  .fold-body { font-size: 13px; }
+}
