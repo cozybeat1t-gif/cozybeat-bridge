@@ -136,6 +136,12 @@ h2 { font-size: clamp(24px, 5.5vw, 32px); font-weight: 800; margin-bottom: 10px;
 
 /* Compare massage gun */
 .vs-table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 14px; }
+.gun-compare-imgs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 14px 0 4px; }
+.gun-box { margin: 0; border-radius: 14px; overflow: hidden; border: 1px solid var(--border); background: #fff; text-align: center; }
+.gun-box.hi { border-color: var(--coral); background: #fff9f7; }
+.gun-box img { width: 100%; height: 180px; object-fit: cover; }
+.gun-box figcaption { padding: 8px 6px; font-size: 14px; font-weight: 800; color: #333; }
+.gun-box.hi figcaption { color: var(--coral-dark); }
 .vs-table th, .vs-table td { border: 1px solid var(--border); padding: 12px 10px; text-align: center; }
 .vs-table th { background: var(--gray-bg); font-weight: 800; }
 .vs-table th.hi { background: #fce3df; color: var(--coral-dark); }
